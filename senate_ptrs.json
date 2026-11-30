@@ -1,6 +1,47 @@
 {
-"updated": "2026-11-29T13:18:54+00:00",
+"updated": "2026-11-30T03:24:37+00:00",
 "reports": [
+{
+"id": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+"name": "John W Hickenlooper",
+"first": "John W",
+"last": "Hickenlooper",
+"filed": "2026-11-29",
+"url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+"title": "Periodic Transaction Report for 11/29/2026",
+"trades": [
+{
+"date": "2026-11-09",
+"owner": "Spouse",
+"ticker": "FWONK",
+"asset": "Liberty Media Corporation - Series C Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Partial)",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-04",
+"owner": "Spouse",
+"ticker": "SIRI",
+"asset": "SiriusXM Holdings Inc. - Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Partial)",
+"lo": 50001.0,
+"hi": 100000.0
+},
+{
+"date": "2026-10-29",
+"owner": "Spouse",
+"ticker": "SIRI",
+"asset": "SiriusXM Holdings Inc. - Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Full)",
+"lo": 100001.0,
+"hi": 250000.0
+}
+]
+},
 {
 "id": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
 "name": "Rand Paul",
