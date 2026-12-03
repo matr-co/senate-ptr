@@ -1,6 +1,107 @@
 {
-"updated": "2026-12-02T05:44:12+00:00",
+"updated": "2026-12-03T07:06:37+00:00",
 "reports": [
+{
+"id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+"name": "David H McCormick",
+"first": "David H",
+"last": "McCormick",
+"filed": "2026-12-02",
+"url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+"title": "Periodic Transaction Report for 12/03/2026",
+"trades": [
+{
+"date": "2026-11-16",
+"owner": "Spouse",
+"ticker": null,
+"asset": "PENNSYLVANIA ST GO\n                                        \n                                        \n                   ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-10",
+"owner": "Spouse",
+"ticker": null,
+"asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"asset_type": "Stock",
+"type": "Purchase",
+"lo": 250001.0,
+"hi": 500000.0
+},
+{
+"date": "2026-11-09",
+"owner": "Spouse",
+"ticker": null,
+"asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"asset_type": "Stock",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-05",
+"owner": "Spouse",
+"ticker": null,
+"asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"asset_type": "Stock",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-04",
+"owner": "Spouse",
+"ticker": null,
+"asset": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"asset_type": "Stock",
+"type": "Purchase",
+"lo": 250001.0,
+"hi": 500000.0
+},
+{
+"date": "2026-11-02",
+"owner": "Spouse",
+"ticker": null,
+"asset": "SPRINGFIELD TWP SCH DIST PA GO\n                                        \n                                        \n       ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 500001.0,
+"hi": 1000000.0
+},
+{
+"date": "2026-11-02",
+"owner": "Spouse",
+"ticker": null,
+"asset": "NORTHAMPTON CNTY PA GEN PURP A REV\n                                        \n                                        \n   ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 250001.0,
+"hi": 500000.0
+},
+{
+"date": "2026-11-02",
+"owner": "Spouse",
+"ticker": null,
+"asset": "CORPUS CHRISTI TEX UTIL SYS REV\n                                        \n                                        \n      ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 250001.0,
+"hi": 500000.0
+},
+{
+"date": "2026-11-02",
+"owner": "Spouse",
+"ticker": null,
+"asset": "ALVIN TEX INDPT SCH DIST GO\n                                        \n                                        \n          ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 250001.0,
+"hi": 500000.0
+}
+]
+},
 {
 "id": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
 "name": "John W Hickenlooper",
