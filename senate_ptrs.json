@@ -1,6 +1,37 @@
 {
-"updated": "2026-12-04T06:49:55+00:00",
+"updated": "2026-12-05T00:54:19+00:00",
 "reports": [
+{
+"id": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+"name": "Timothy P Sheehy",
+"first": "Timothy P",
+"last": "Sheehy",
+"filed": "2026-12-04",
+"url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+"title": "Periodic Transaction Report for 12/04/2026",
+"trades": [
+{
+"date": "2026-06-30",
+"owner": "Self",
+"ticker": null,
+"asset": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Select Medical\n                                        \n               ",
+"asset_type": "Non-Public Stock",
+"type": "Purchase",
+"lo": 1001.0,
+"hi": 15000.0
+},
+{
+"date": "2026-10-20",
+"owner": "Self",
+"ticker": null,
+"asset": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Primary Care Parent II, LLC\n                                        \n  ",
+"asset_type": "Non-Public Stock",
+"type": "Sale (Full)",
+"lo": 1001.0,
+"hi": 15000.0
+}
+]
+},
 {
 "id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
 "name": "David H McCormick",
