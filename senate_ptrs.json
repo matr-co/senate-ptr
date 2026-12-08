@@ -1,6 +1,47 @@
 {
-"updated": "2026-12-07T03:25:30+00:00",
+"updated": "2026-12-08T04:59:27+00:00",
 "reports": [
+{
+"id": "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+"name": "Thomas H Tuberville",
+"first": "Thomas H",
+"last": "Tuberville",
+"filed": "2026-12-07",
+"url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+"title": "Periodic Transaction Report for 12/07/2026",
+"trades": [
+{
+"date": "2026-11-30",
+"owner": "Self",
+"ticker": null,
+"asset": "AAPL - Apple Inc. - Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Partial)",
+"lo": 50001.0,
+"hi": 100000.0
+},
+{
+"date": "2026-11-30",
+"owner": "Self",
+"ticker": null,
+"asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Partial)",
+"lo": 15001.0,
+"hi": 50000.0
+},
+{
+"date": "2026-11-30",
+"owner": "Joint",
+"ticker": null,
+"asset": "ORCL - Oracle Corporation Common Stock",
+"asset_type": "Stock",
+"type": "Sale (Partial)",
+"lo": 1001.0,
+"hi": 15000.0
+}
+]
+},
 {
 "id": "79f071aa-f042-4d52-b525-8ebc5808d09c",
 "name": "Timothy P Sheehy",
