@@ -1,6 +1,87 @@
 {
-"updated": "2026-12-09T03:45:00+00:00",
+"updated": "2026-12-10T07:35:54+00:00",
 "reports": [
+{
+"id": "5bd12135-e879-4644-b658-8b2732c1ea80",
+"name": "Rick Scott",
+"first": "Rick",
+"last": "Scott",
+"filed": "2026-12-09",
+"url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+"title": "Periodic Transaction Report for 12/09/2026",
+"trades": [
+{
+"date": "2026-11-13",
+"owner": "Spouse",
+"ticker": null,
+"asset": "King County Washington Sewer Revenue Bond\n                                        \n                                     ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 250001.0,
+"hi": 500000.0
+},
+{
+"date": "2026-11-10",
+"owner": "Self",
+"ticker": null,
+"asset": "Texas Water Dev Brd Revenue Bond\n                                        \n                                        \n     ",
+"asset_type": "Municipal Security",
+"type": "Sale (Full)",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-10",
+"owner": "Self",
+"ticker": null,
+"asset": "Charleston SC Waterworks & Sewer Revenue Bond\n                                        \n                                 ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-12",
+"owner": "Self",
+"ticker": null,
+"asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond\n                                        \n                          ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-12",
+"owner": "Spouse",
+"ticker": null,
+"asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond\n                                        \n                          ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 100001.0,
+"hi": 250000.0
+},
+{
+"date": "2026-11-12",
+"owner": "Self",
+"ticker": null,
+"asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond\n                                        \n                          ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 500001.0,
+"hi": 1000000.0
+},
+{
+"date": "2026-11-12",
+"owner": "Spouse",
+"ticker": null,
+"asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond\n                                        \n                          ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 250001.0,
+"hi": 500000.0
+}
+]
+},
 {
 "id": "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
 "name": "Thomas H Tuberville",
