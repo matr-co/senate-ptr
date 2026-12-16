@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-15T05:00:07+00:00",
+"updated": "2026-12-16T02:15:33+00:00",
 "reports": [
+{
+"id": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+"name": "Alan Armstrong",
+"first": "Alan",
+"last": "Armstrong",
+"filed": "2026-12-15",
+"url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+"title": "Periodic Transaction Report for 12/15/2026",
+"trades": [
+{
+"date": "2026-11-25",
+"owner": "Joint",
+"ticker": null,
+"asset": "Florida State Transportation Revenue Bond\n                                        \n                                     ",
+"asset_type": "Municipal Security",
+"type": "Purchase",
+"lo": 15001.0,
+"hi": 50000.0
+}
+]
+},
+{
+"id": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+"name": "A. Mitchell McConnell, Jr.",
+"first": "A. Mitchell",
+"last": "McConnell, Jr.",
+"filed": "2026-12-15",
+"url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+"title": "Periodic Transaction Report for 12/15/2026",
+"trades": [
+{
+"date": "2026-12-01",
+"owner": "Spouse",
+"ticker": "WFC",
+"asset": "Wells Fargo & Company Common Stock",
+"asset_type": "Stock",
+"type": "Purchase",
+"lo": 15001.0,
+"hi": 50000.0
+}
+]
+},
 {
 "id": "5bd12135-e879-4644-b658-8b2732c1ea80",
 "name": "Rick Scott",
